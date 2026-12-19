@@ -1,0 +1,47 @@
+body {
+    background-color: #f4f5f7;
+    color: #1f2937;
+    margin: 0;
+    padding: 30px 15px;
+  }
+.container {
+    max-width: 680px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 28px 32px;
+    border-radius: 10px;
+
+}
+.checkboxlabel {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+ }
+  
+.cataloglist {
+    border-top: 1px;
+    margin-bottom: 18px;
+}
+button {
+    padding: 7px 14px;
+    border: 1px;
+    background-color: #1e40af;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    color: #ffffff;
+}
+.prbtn {
+    background-color: #1e40af;
+    color: #ffffff;
+    border-color: #1e40af;
+}
+.search-result {
+    margin-top: 14px;
+    font-size: 14px;
+}
+.cardtitle{
+    display: flex;
+    gap: 5px;
+}

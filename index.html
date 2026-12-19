@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог оборудования</title>
+    <script src="index.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Каталог оборудования</h1>
+        <div class="filters">
+            <label for="categorySelect">Категория</label>
+            <select id="categorySelect">
+                <option value="all">Все категории</option>
+                <option value="Плюшевые игрушки">Плюшевые игрушки</option>
+                <option value="Развивающие игры">Развивающие игры</option>
+                <option value="Для малышей">Для малышей</option>
+            </select>
+
+            <label class="checkboxlabel">
+                <input type="checkbox" id="stockcheckbox">
+                Только в наличии
+            </label>
+        </div>
+        <div id="cataloglist" class="cataloglist"></div>
+        <div class="namessection">
+            <button id="shownamesbtn" type="button">Показать названия</button>
+            <p id="namesoutput" class="namesoutput"></p>
+        </div>
+        <div class="searchsection">
+            <h2>Поиск по инвентарному коду</h2>
+            <div class="searchcontrols">
+                <label for="codeinput">Код</label>
+                <input type="text" id="codeinput" placeholder="Например, 13">
+                <button id="searchbtn" type="button" class="prbtn">Найти</button>
+            </div>
+            <div id="searchresult" class="searchresult"></div>
+        </div>
+    </div>
+</body>
+
+</html>
